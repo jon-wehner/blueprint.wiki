@@ -1,8 +1,8 @@
 # User Auth
 - Login
-* Display HTML form to user allowing them to enter account info and register
-* Make POST request with newly acquired info, send to DB to create new row on Users table
-* Utilize csurf protection when making POST request
+  * Display HTML form to user allowing them to enter account info and register
+  * Make POST request with newly acquired info, send to DB to create new row on Users table
+  * Utilize csurf protection when making POST request
 - Logout
 * If user is logged in, display simple button allowing users to log out
 * Delete session token that contains the info on currently logged in user
