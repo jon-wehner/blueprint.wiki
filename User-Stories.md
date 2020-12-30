@@ -51,9 +51,9 @@ As an unauthorized user, I want to be able to create an account, so that I can a
 - How long of a password will users need to provide?
   - Users will need to choose a password at least 8 characters long.
 - What route will the user signup at?
-- We will use "user/signup"
+  - We will use "user/signup"
 - Will users be logged in after registering?
-- Users will be logged in and redirected to the "/" route.
+  - Users will be logged in and redirected to the "/" route.
 - What will happen if a user tries to sign up with a username or email that is already in use?
   - The user will be displayed a list of errors.
 - What will happen if the confirmed password does not match?
@@ -138,3 +138,27 @@ As a logged-in user, I want to be able to create, modify, and delete projects to
 ---
 
 As a logged-in user, I want to be able to create, modify, and delete my tasks within each of my projects.
+
+## Questions
+- How will I create a new task?
+  - Users will click a button with a plus sign to add a new task. A form will be revealed for me to fill in the required task information.
+- What information will I need to provide for a task?
+  - Task name, deadline, importance, status, tags(optional)
+- How will I delete a task?
+  - User will click a button next to the task with a red x to delete the task.
+- How will I edit a task?
+  - User will click a button next to the task that says edit to edit the task.
+- What will the task list look like?
+  - The task list will be a filterable list that can be sorted with columns displaying task information.
+- How will users search for task?
+  - There will be a dropdown field with tags next to a search button.
+
+## Tasks Acceptance
+1.  **Given** that I'm a logged in user
+    - **When** I want to create a task
+    - **Then** I will click the create task button and fill out a form.
+2. **When** I want to delete a task
+    - **Then** I will click a delete button and my task will be deleted.
+3. **When** I want to edit a task
+    - **Then** I will click the edit button, and I will edit fields in the form and click submit.
+
