@@ -140,6 +140,7 @@ As a logged-in user, I want to be able to create, modify, and delete projects to
 As a logged-in user, I want to be able to create, modify, and delete my tasks within each of my projects.
 
 ## Questions
+
 - How will I create a new task?
   - Users will click a button with a plus sign to add a new task. A form will be revealed for me to fill in the required task information.
 - What information will I need to provide for a task?
@@ -154,23 +155,45 @@ As a logged-in user, I want to be able to create, modify, and delete my tasks wi
   - There will be a dropdown field with tags next to a search button.
 
 ## Tasks Acceptance
+
 1.  **Given** that I'm a logged in user
     - **When** I want to create a task
     - **Then** I will click the create task button and fill out a form.
-2. **When** I want to delete a task
+2.  **When** I want to delete a task
     - **Then** I will click a delete button and my task will be deleted.
-3. **When** I want to edit a task
+3.  **When** I want to edit a task
     - **Then** I will click the edit button, and I will edit fields in the form and click submit.
 
-
 # Project Summary
+
 - Where will I see my project summary?
   - When a user clicks on a project they will see the project summary on the right.
 - What information will be displayed about my project?
   - Users will be shown a text description of the project(if they entered one), number of tasks, and number of completed tasks.
 
-## Project Summary Acceptance
-1. **Given** That I'm a logged-in user
-    - **When** I'm on the /project/:id route
-    - **Then** there will be a container that shows the summary for that project.
+## Project Summary Acceptance Criteria
 
+1. **Given** That I'm a logged-in user
+   - **When** I'm on the /project/:id route
+   - **Then** there will be a container that shows the summary for that project.
+
+# Search
+
+---
+
+As a logged-in user, I want to be able to search through my existing projects and the tasks they contain.
+
+## Search Questions
+
+- How can I use the search feature?
+  - Each page will have a searchbar at the top that will accept text queries
+- What will happen when I hit the search button?
+  - The app will display a list of tasks that match the search query
+
+## Search Acceptance Criteria
+
+1. **Given** That I'm a logged-in user
+   - **When** I'm on any route of the app
+   - **Then** there will be a searchbar that allows me to quickly find any task I'm looking for.
+2. - **When** I submit my search query
+   - **Then** I will be shown a list of tasks that match my search.
