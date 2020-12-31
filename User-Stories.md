@@ -162,3 +162,15 @@ As a logged-in user, I want to be able to create, modify, and delete my tasks wi
 3. **When** I want to edit a task
     - **Then** I will click the edit button, and I will edit fields in the form and click submit.
 
+
+# Project Summary
+- Where will I see my project summary?
+  - When a user clicks on a project they will see the project summary on the right.
+- What information will be displayed about my project?
+  - Users will be shown a text description of the project(if they entered one), number of tasks, and number of completed tasks.
+
+## Project Summary Acceptance
+1. **Given** That I'm a logged-in user
+    - **When** I'm on the /project/:id route
+    - **Then** there will be a container that shows the summary for that project.
+

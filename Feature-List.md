@@ -29,10 +29,11 @@
 - Task Properties
   * See tasks table schema for further detail
 # Project Summary (num tasks, num completed)
-- Text description of project
-- Total Number of tasks
-- Number of tasks completed
+- Displays a text description of the project
+- Displays the total number of tasks associated with the project.
+- Displays the number of completed tasks on the project.
 # Search
-- search by category
-- search by deadline
+- Users will be able to type in a search box and display all tasks that match the search string.
+- Users will be able to filter tasks by deadline.
+- Users will be able to filter tasks by tags.
 
