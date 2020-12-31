@@ -11,6 +11,11 @@
   - Display "Demo User" button, sends POST request containing pre-defined info for a sample user
   - Send request to specific server route that contains hardcoded info for the pre-defined Demo User
 
+# Groups
+- Users will be able to add other users to groups.
+- All users in a group will be able to see and edit all of the projects associated with that group.
+- Every user will be associated with their own group by default for individual projects.
+
 # Projects
 
 - Add/Remove/Edit projects

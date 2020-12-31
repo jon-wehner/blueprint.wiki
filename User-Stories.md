@@ -96,6 +96,29 @@ As a logged-in user, I want to logout via a button on the navigation bar, so tha
    - **When** I hit the logout button
    - **Then** the server will redirect to the root '/' route
 
+# Groups
+
+---
+
+As a logged-in user, I want to add my team members to a group so that we can callaborate.
+
+## Group Questions
+- How will users create groups?
+  - There will be a button in the side bar to create a group, which will bring up a group information pane to be filled out.
+- How will users add each other to groups?
+  - Users will open the group page, and there will be a field to add someone else by username.
+- What will users be able to do on shared projects?
+  - Users will be able to edit them just the same as their own projects.
+
+## Groups Acceptance Criteria
+
+1. **Given** that I'm a logged-in user
+    **When** I want to create a group
+    **Then** I will click the create group button. I will be displayed a form to fill out my group information.
+2. **Given** that I'm a member of a group
+    **When** I want to add a user to one of my groups
+    **Then** there will be a search bar for me to search for my teammtes by username.
+
 # Projects
 
 ---
