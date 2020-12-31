@@ -113,11 +113,11 @@ As a logged-in user, I want to add my team members to a group so that we can cal
 ## Groups Acceptance Criteria
 
 1. **Given** that I'm a logged-in user
-    **When** I want to create a group
-    **Then** I will click the create group button. I will be displayed a form to fill out my group information.
+    - **When** I want to create a group
+    - **Then** I will click the create group button. I will be displayed a form to fill out my group information.
 2. **Given** that I'm a member of a group
-    **When** I want to add a user to one of my groups
-    **Then** there will be a search bar for me to search for my teammtes by username.
+    - **When** I want to add a user to one of my groups
+    - **Then** there will be a search bar for me to search for my teammtes by username.
 
 # Projects
 
@@ -145,15 +145,15 @@ As a logged-in user, I want to be able to create, modify, and delete projects to
 ## Project Acceptance Criteria
 
 1. **Given** that I'm a logged in user
-   - **When** I land on the projects page
-   - **Then** I can see my projects
-2. - **When** I click on one of my projects
+    - **When** I land on the projects page
+    - **Then** I can see my projects
+2. **When** I click on one of my projects
    - **Then** I'll be taken to a page that shows the specifics of the project
-3. - **When** I click on the "Create Project" button
+3. **When** I click on the "Create Project" button
    - **Then** I'll be shown a form that will let me fill in the details of my new project
-4. - **When** I click on the "Edit Project" button
+4. **When** I click on the "Edit Project" button
    - **Then** I'll be shown a form that will let me edit the details of my project
-5. - **When** I enter my project information in the wrong format
+5. **When** I enter my project information in the wrong format
    - **Then** the page will display a helpful list of errors to guide me
 
 # Tasks
@@ -197,8 +197,8 @@ As a logged-in user, I want to be able to create, modify, and delete my tasks wi
 ## Project Summary Acceptance Criteria
 
 1. **Given** That I'm a logged-in user
-   - **When** I'm on the /project/:id route
-   - **Then** there will be a container that shows the summary for that project.
+    - **When** I'm on the /project/:id route
+    - **Then** there will be a container that shows the summary for that project.
 
 # Search
 
@@ -215,8 +215,8 @@ As a logged-in user, I want to be able to search through my existing projects an
 
 ## Search Acceptance Criteria
 
-1. **Given** That I'm a logged-in user
-   - **When** I'm on any route of the app
-   - **Then** there will be a searchbar that allows me to quickly find any task I'm looking for.
-2. - **When** I submit my search query
+1.  **Given** That I'm a logged-in user
+    - **When** I'm on any route of the app
+    - **Then** there will be a searchbar that allows me to quickly find any task I'm looking for.
+2. **When** I submit my search query
    - **Then** I will be shown a list of tasks that match my search.
