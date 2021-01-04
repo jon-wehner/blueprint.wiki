@@ -1,6 +1,6 @@
 # Login
 
-As an unauthorized user, I want to be able to login to the webside so that I can access my projects.
+As an unauthorized user, I want to be able to login to the website so that I can access my projects.
 
 ## Questions
 
